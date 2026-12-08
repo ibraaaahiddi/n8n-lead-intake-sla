@@ -3,6 +3,22 @@
   "nodes": [
     {
       "parameters": {
+        "content": "LEAD INTAKE\nLogs every inquiry, so nothing gets lost.\n\nSETUP\n1. Create a Google Sheet with one tab named exactly:\n   Leads\n   and this header row in row 1:\n   id, received_at, name, email, phone, message, source, status, reply_received, draft, sent_at, alerted\n2. Paste the sheet id into \"Log Lead\".\n3. Connect a Google Sheets credential.\n4. Activate, then POST a test lead to:\n   https://YOUR-N8N-HOST/webhook/speed-to-lead\n\nIt never replies to anyone. It only records the lead.\n\nCompanion workflow: \"SLA Alerts - chase unanswered leads\".",
+        "height": 320,
+        "width": 460,
+        "color": 4
+      },
+      "id": "00000000-0000-4000-8000-658076694199",
+      "name": "Read me first",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -640,
+        -80
+      ]
+    },
+    {
+      "parameters": {
         "httpMethod": "POST",
         "path": "speed-to-lead",
         "responseMode": "onReceived",

@@ -3,6 +3,22 @@
   "nodes": [
     {
       "parameters": {
+        "content": "SLA ALERTS\nEmails YOU when a lead is still unanswered.\n\nRuns every 15 minutes and sends one alert per escalation level:\n5 minutes, 1 hour, 24 hours.\n\nSETUP\n1. Same sheet and header row as the Lead Intake workflow.\n2. Paste the sheet id into \"Read Leads\" and \"Mark Alerted\".\n3. In \"Email SLA Alert\", set the from and to addresses to your own email,\n   then connect an email (SMTP) credential.\n4. Activate.\n\nA lead counts as answered once sent_at is filled in, or once status is\nsent / replied / closed / lost.\n\nThe check runs on a 15 minute clock, so a 5 minute alert can arrive up to\n15 minutes late. That is the honest limit of this design.",
+        "height": 320,
+        "width": 460,
+        "color": 4
+      },
+      "id": "00000000-0000-4000-8000-283989369897",
+      "name": "Read me first",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        -640,
+        -80
+      ]
+    },
+    {
+      "parameters": {
         "rule": {
           "interval": [
             {
